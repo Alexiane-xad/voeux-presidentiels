@@ -1,4 +1,4 @@
-# Les vœux présidentiels de la Ve République (1959–2025) — analyse textuelle
+# Les vœux présidentiels de la Ve République (1959–2025): analyse textuelle
 
 Projet de statistique textuelle réalisé en Licence Sciences du langage (Université Sorbonne Nouvelle, 2024-2025) par **Alexiane Arphexad**, **Dongun Kim** et **Vincent Lacoste**.
 
