@@ -1,0 +1,9 @@
+pandas
+nltk
+scikit-learn
+textblob
+textblob-fr
+matplotlib
+seaborn
+wordcloud
+jupyter
